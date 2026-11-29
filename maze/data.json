@@ -1,7 +1,8 @@
-
 {
   "code": "tds-efe90372fb",
   "orders": 14,
   "revenue": 2749,
-  "top_item": "vada"
+  "top_item": "vada",
+  "version": 2,
+  "currency": "INR"
 }
